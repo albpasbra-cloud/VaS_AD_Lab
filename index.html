@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mechanisms of Neuronal Maintenance lab</title>
+<meta name="claude:search" content="A one-page website for a neuroscience research lab studying microglia, blood vessels and hypoxia in Alzheimer's disease. Visitors read about the research lines, team, selected publications, news and how to join or get in touch. It looks like a clean academic lab homepage with a banner of fluorescence images of a mouse brain section.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1214);--alt:light-dark(#f2f5f5,#131b1e);--ink:light-dark(#14171a,#e7ecec);--mute:light-dark(#55606a,#9aa8ad);--red:light-dark(#b8213f,#ff5d7a);--teal:light-dark(#0b5d63,#5fc4c9);--rule:light-dark(#dbe2e3,#25323a);--deep:#0d1a1d}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Spectral,Georgia,serif;font-weight:500;line-height:1.1;margin:0 0 .5em}
+h2{font-size:clamp(30px,4vw,42px)}h3{font-size:22px}
+a{color:var(--teal)}p{margin:0 0 1em;max-width:68ch}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+section{padding:clamp(56px,8vw,96px) 0;border-top:1px solid var(--rule)}
+.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+header .wrap{display:flex;align-items:center;gap:20px;min-height:60px;flex-wrap:wrap}
+.brand{font-family:Spectral,serif;font-size:19px;font-weight:600;color:var(--ink);text-decoration:none;margin-right:auto}
+nav{display:flex;gap:4px;overflow-x:auto}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-size:15px;padding:10px 10px;border-radius:6px}
+nav a:hover,nav a:focus-visible{background:var(--alt)}
+@media(max-width:820px){nav{width:100%;padding-bottom:6px}}
+</style>
+<header><div class="wrap">
+<a class="brand" href="#top">Neuronal Maintenance Lab</a>
+<nav aria-label="Sections"><a href="#research">Research</a><a href="#team">Team</a><a href="#publications">Publications</a><a href="#news">News</a><a href="#join">Join us</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<style>
+.hero{background:var(--deep);color:#eef4f4;border:0}
+.hero{padding-top:0;background:#050505}.hero .wrap{max-width:900px;text-align:center}.hero p{margin-inline:auto}.btns{justify-content:center}
+.banner{display:block;width:100%;max-width:1600px;height:auto;margin:0 auto clamp(28px,4vw,48px)}
+.hero h1{font-size:clamp(38px,5.4vw,58px);margin-bottom:.35em}
+.kicker{color:#8fd3d6;font-size:15px;margin-bottom:14px}
+.hero p{color:#c9d6d7;font-size:18px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:8px;background:#ff5d7a;color:#1a0710;font-weight:600;text-decoration:none}
+.btn.ghost{background:transparent;color:#eef4f4;border:1px solid #4a6267}
+.btn:focus-visible{outline:3px solid #8fd3d6;outline-offset:2px}
+.fig{margin:0;justify-self:center}.fig img{width:100%;max-width:440px;height:auto;display:block;border-radius:14px;margin:0 auto}
+.fig figcaption{font-size:13px;color:#93a7aa;margin-top:8px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}}
+</style>
+<section class="hero" id="top">
+<img class="banner" src="banner.jpg" width="2410" height="616" alt="Merged image and four fluorescence channels of a coronal mouse brain section: nuclei, microglia, blood vessels and astrocytes">
+<div class="wrap">
+<div>
+<div class="kicker">Neurosciences · IBiS, Seville · Group IBiS-B-05</div>
+<h1>Mechanisms of Neuronal Maintenance</h1>
+<p>We study how non-neuronal cells, microglia and the endothelial cells of blood vessels, shape brain health and disease, with a focus on hypoxia and angiogenesis in Alzheimer's disease.</p>
+<div class="btns"><a class="btn" href="#research">Our research</a><a class="btn ghost" href="#join">Join the lab</a></div>
+</div>
+
+</div></section>
+
+
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-content:start}
+.facts div{border-top:2px solid var(--teal);padding-top:10px}
+.facts b{display:block;font-family:Spectral,serif;font-size:30px;font-weight:500;color:var(--teal);line-height:1.1}
+.facts span{font-size:14.5px;color:var(--mute)}
+@media(max-width:760px){.about{grid-template-columns:1fr}}
+</style>
+<section id="about"><div class="wrap about">
+<div>
+<h2>A vascular view of Alzheimer's disease</h2>
+<p>Led by Dr. Alberto Pascual (CSIC), our group at the Institute of Biomedicine of Seville investigates the role of non-neuronal cells in brain physiology and pathology. We have shown that hypoxia and angiogenesis signalling pathways play an important part in Alzheimer's disease.</p>
+<p>We described a new mechanism by which blood vessels are altered during the disease, causing hypoxia and nutrient stress in microglia. Vascular scars are a new histopathological finding in Alzheimer's models and point to a vascular hypothesis of disease progression: non-productive angiogenesis.</p>
+<p>We work with genetically modified mice and combine histology, behaviour, biochemistry, molecular biology and bioinformatics.</p>
+</div>
+<div class="facts">
+<div><b>Microglia</b><span>the brain's resident immune cells, and how their metabolism adapts to disease</span></div>
+<div><b>Endothelium</b><span>blood vessel cells and the angiogenesis that fails around amyloid plaques</span></div>
+<div><b>Brain metabolism</b><span>how the brain shares fuel between its cells, and how microglial metabolism shapes energy use in health and disease</span></div>
+<div><b>Since 2007</b><span>an independent group at IBiS, part of CSIC, the University of Seville and CIBERNED; we coordinate the Spanish Hypoxia Network</span></div>
+</div>
+</div></section>
+
+<style>
+#research{background:var(--alt)}
+.lines{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px;margin-top:28px}
+.line{background:var(--bg);border-radius:14px;padding:clamp(22px,3vw,34px);border:1px solid var(--rule)}
+.line{overflow:hidden}.line img{display:block;width:calc(100% + 2*clamp(22px,3vw,34px));max-width:none;margin:calc(-1*clamp(22px,3vw,34px)) calc(-1*clamp(22px,3vw,34px)) 22px;aspect-ratio:4/3;object-fit:cover;background:#000}.line img.w{object-fit:contain;background:#fff;padding:12px}
+.line .cap{font-size:13.5px;color:var(--mute);margin:-12px 0 18px}
+.line .n{font-size:14px;color:var(--red);font-weight:600;margin-bottom:8px}
+.line ul{padding-left:1.1em;margin:0;color:var(--mute);font-size:15.5px}
+.line li{margin-bottom:6px}
+.line .f{margin-top:16px;padding-top:12px;border-top:1px solid var(--rule);font-size:13.5px;color:var(--mute)}
+.path{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:0;margin-top:40px;border-top:1px solid var(--rule)}
+.path div{padding:14px 16px 0 0;font-size:14.5px;color:var(--mute)}
+.path b{display:block;font-family:Spectral,serif;font-size:22px;font-weight:500;color:var(--teal)}
+</style>
+<section id="research"><div class="wrap">
+<h2>Research lines</h2>
+<p>Our work moved from trophic support of dopaminergic neurons in Parkinson's disease to hypoxia signalling in the Alzheimer's brain. Today one question links it all: how do microglia get, use and share fuel, and what happens to the brain when that supply fails?</p>
+<div class="lines" id="lines"></div>
+<div class="path" id="path"></div>
+</div></section>
+
+<style>
+.people{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:22px;margin-top:28px}
+.person{display:flex;gap:14px;align-items:center}
+.av{flex:none;width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-family:Spectral,serif;font-size:22px;color:#fff;background:var(--teal)}
+.person:nth-child(3n+2) .av{background:var(--red)}.person:nth-child(3n) .av{background:#5b4fa8}
+.person b{display:block;font-weight:600}.person span{font-size:14.5px;color:var(--mute)}
+.note{font-size:13.5px;color:var(--mute);margin-top:22px}
+.alumni{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0 28px}
+.alumni div{padding:12px 0;border-top:1px solid var(--rule);font-size:15px}
+.alumni b{display:block;font-weight:600}.alumni span{color:var(--mute);font-size:14px}
+</style>
+<section id="team"><div class="wrap">
+<h2>Team</h2>
+<p>We are a team of ten: a CSIC principal investigator, a senior University of Seville researcher, a postdoc, six PhD students and a technician who keeps our many mouse lines running.</p>
+<div class="people" id="people"></div>
+<h3 style="margin-top:48px">Alumni</h3>
+<p>Seven PhD theses completed in the lab since 2011. Where our graduates went next:</p>
+<div class="alumni" id="alumni"></div>
+</div></section>
+
+<style>
+#publications{background:var(--alt)}
+.pubs{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:0}
+.pub{display:grid;grid-template-columns:72px minmax(0,1fr);gap:18px;padding:20px 0;border-top:1px solid var(--rule)}
+.pub .y{font-family:Spectral,serif;font-size:26px;color:var(--teal)}
+.pub b{display:block;font-family:Spectral,serif;font-size:19px;font-weight:500;line-height:1.3;margin-bottom:4px}
+.pub .a{font-size:14.5px;color:var(--mute)}
+.pub .j{font-size:14.5px}.pub .j i{color:var(--red);font-style:normal;font-weight:600}
+@media(max-width:520px){.pub{grid-template-columns:1fr;gap:4px}}
+</style>
+<section id="publications"><div class="wrap">
+<h2>Publications</h2>
+<p>Research papers from the lab with Alberto Pascual as corresponding author.</p>
+<ol class="pubs" id="pubs"></ol>
+</div></section>
+
+<style>
+.news{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px;margin-top:28px}
+.news article{border-top:3px solid var(--red);padding-top:14px}
+.news time{font-size:14px;color:var(--mute)}
+.news h3{margin:6px 0 8px}
+.news p{font-size:15.5px;color:var(--mute)}
+</style>
+<section id="news"><div class="wrap">
+<h2>News</h2>
+<div class="news" id="newsList"></div>
+</div></section>
+
+<style>
+.join{background:var(--teal);color:#fff;border:0}
+:root[data-theme=dark] .join,.join{--t:#fff}
+.join .wrap{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:40px;align-items:center}
+.join p{color:#e3f2f2}
+.join ul{margin:0;padding-left:1.1em;color:#e3f2f2}
+.join li{margin-bottom:8px}
+.join a{color:#fff}
+@media (prefers-color-scheme:dark){.join{background:#0b4a4f}}
+:root[data-theme=light] .join{background:#0b5d63}:root[data-theme=dark] .join{background:#0b4a4f}
+@media(max-width:760px){.join .wrap{grid-template-columns:1fr}}
+</style>
+<section class="join" id="join"><div class="wrap">
+<div>
+<h2>Join us</h2>
+<p>We welcome motivated students and researchers interested in microglia, brain vasculature and neurodegeneration. If you would like to do a bachelor's or master's project, a PhD or a postdoc with us, send a short CV and a few lines on your interests to Alberto Pascual.</p>
+<a class="btn" href="mailto:apascual-ibis@us.es?subject=Joining%20the%20lab">apascual-ibis@us.es</a>
+</div>
+<ul>
+<li>Undergraduate and master's projects (TFG / TFM)</li>
+<li>PhD positions through national and regional calls</li>
+<li>Postdoctoral fellowships, such as Juan de la Cierva, Marie Skłodowska-Curie or Ramón y Cajal</li>
+</ul>
+</div></section>
+
+<style>
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px;margin-top:24px}
+.contact div{font-size:15.5px}
+.contact b{display:block;font-size:14px;color:var(--mute);font-weight:500;margin-bottom:4px}
+footer{border-top:1px solid var(--rule);padding:26px 0;font-size:13.5px;color:var(--mute)}
+</style>
+<section id="contact"><div class="wrap">
+<h2>Contact</h2>
+<div class="contact">
+<div><b>Principal investigator</b>Dr. Alberto Pascual<br><a href="mailto:apascual-ibis@us.es">apascual-ibis@us.es</a></div>
+<div><b>Address</b>Instituto de Biomedicina de Sevilla (IBiS)<br>Campus Hospital Universitario Virgen del Rocío<br>Avda. Manuel Siurot s/n, 41013 Sevilla, Spain</div>
+<div><b>Institute switchboard</b>+34 955 923 000<br><a href="https://www.ibis-sevilla.es/">ibis-sevilla.es</a></div>
+</div>
+</div></section>
+
+<footer><div class="wrap">Mechanisms of Neuronal Maintenance · IBiS (CSIC / Universidad de Sevilla / Hospitales Universitarios Virgen del Rocío y Macarena) · CIBERNED</div></footer>
+
+<script>
+{
+const lines=[
+{img:['microglia.jpg','','Microglia (red) around a cell positive for cleaved caspase-3 (green), with nuclei in blue'],cap:'Microglia (red) surround an apoptotic cell labelled for cleaved caspase-3 (green). Nuclei in blue (DAPI).',n:'Line 1 \u00b7 Microglial metabolism',t:'How microglia fuel their work',p:'At rest, microglia survey the brain on little fuel. When they respond to development or disease, they switch on glucose oxidation in their mitochondria. We ask how carbohydrate use is controlled in microglia and how it sets their state: watchful, active or dysfunctional.',k:['Mitochondrial respiration (OXPHOS) is dispensable for microglial work in development but essential to prevent dysfunction','Glucose and fructose transporters (GLUT1, GLUT5) as switches between microglial states','HIF1 and the regulation of carbohydrate metabolism in microglia'],f:'Current project: SWEETMICROGLIA, Plan Nacional (AEI)'},
+{img:['vessels.jpg','','Brain endothelial cells and vascular scars stained with IB4 (red) around an amyloid plaque at the centre, with red blood cells in green, perfused vessels in white, and the plaque and nuclei in blue'],cap:'Endothelial cells and vascular scars (VaS) labelled with IB4 (red) around a central A\u03b2 plaque. Red blood cells in green, perfused vessels in white, A\u03b2 plaque and nuclei in blue (DAPI).',n:'Line 2 \u00b7 Brain vasculature',t:'Non-productive angiogenesis in Alzheimer\u2019s disease',p:'The Alzheimer\u2019s brain switches on angiogenic signals yet loses capillaries around amyloid plaques. We found that angiogenesis starts there but never finishes, because NOTCH signalling fails, and the half-built vessels are taken apart, leaving vascular scars.',k:['Endothelial disassembly and vascular scars around plaques','Presenilin, gamma-secretase and NOTCH signalling in brain endothelium','Blood\u2013brain barrier damage and endothelial markers of disease progression'],f:'Completed project: BBBAD, Plan Nacional (AEI) 2021'},
+{img:['render3d.jpg','w','3D rendering of a single microglial cell'],cap:'3D rendering of a microglial cell.',n:'Line 3 \u00b7 Where the two meet',t:'Starved sentinels: vessels, fuel and microglia',p:'When vessels around plaques fail, nearby microglia lose oxygen and nutrients and stop protecting the brain. We study how hypoxia and fuel shortage turn protective microglia into harmful ones, and how the metabolism of microglia shapes energy use across the brain.',k:['Hypoxia and HIF1 compromise the mitochondria of plaque-associated microglia','The PHD3\u2013FOXO3 axis drives a harmful interferon response','Microglial metabolism and brain-wide energy use in Alzheimer\u2019s disease and development'],f:'With partners in Luxembourg, Bonn and Spain'}
+];
+document.getElementById('lines').innerHTML=lines.map(l=>`<div class="line"><img src="${l.img[0]}" class="${l.img[1]}" alt="${l.img[2]}" loading="lazy">${l.cap?`<p class="cap">${l.cap}</p>`:''}<div class="n">${l.n}</div><h3>${l.t}</h3><p>${l.p}</p><ul>${l.k.map(x=>`<li>${x}</li>`).join('')}</ul><div class="f">${l.f}</div></div>`).join('');
+
+const path=[['2007\u20132014','GDNF and trophic support of dopaminergic neurons (Parkinson\u2019s disease)'],['2014\u20132021','Hypoxia signalling in microglia and endothelium (Alzheimer\u2019s disease)'],['2021\u20132024','Non-productive angiogenesis and the blood\u2013brain barrier'],['Now','Carbohydrate metabolism in microglia']];
+document.getElementById('path').innerHTML=path.map(([y,t])=>`<div><b>${y}</b>${t}</div>`).join('');
+
+const people=[
+['Alberto Pascual','Principal investigator, CSIC'],
+['Alicia E. Rosales-Nieves','Senior researcher, Universidad de Sevilla'],
+['Julia Corral Sarasa','Postdoctoral researcher, Juan de la Cierva'],
+['Bella Mora Romero','PhD student'],
+['Silvia Qui\u00f1ones Ca\u00f1ete','PhD student'],
+['Juan Luis L\u00f3pez Og\u00e1yar','PhD student'],
+['Fernando Garrido Mu\u00f1oz','PhD student'],
+['Pilar Garc\u00eda Llorena','PhD student'],
+['Carmen Prados Rodr\u00edguez','PhD student'],
+['Noelia Morano Catal\u00e1n','Lab technician']
+];
+document.getElementById('people').innerHTML=people.map(([n,r])=>`<div class="person"><div class="av">${n.replace(/\./g,'').split(' ').filter(w=>/^[A-Z]/.test(w)).slice(0,2).map(w=>w[0]).join('')}</div><div><b>${n}</b><span>${r}</span></div></div>`).join('');
+
+const alumni=[
+['Mar\u00eda Isabel \u00c1lvarez-Vergara','PhD 2021 \u00b7 postdoc, Institute for Neurovascular Cell Biology, Bonn'],
+['Nieves Lara-Ure\u00f1a','PhD 2020 \u00b7 postdoc, CABIMER, Seville'],
+['Manuel A. S\u00e1nchez-Garc\u00eda','PhD 2018 \u00b7 postdoc, University of Edinburgh'],
+['Clara Ortega-de San Luis','PhD 2016 \u00b7 Ram\u00f3n y Cajal fellow, Universidad de Ja\u00e9n'],
+['Antonio Heras-Garv\u00edn','PhD 2015 \u00b7 staff scientist, Medical University of Innsbruck'],
+['Mar\u00eda Hidalgo-Figueroa','PhD 2012 \u00b7 associate professor, Universidad de C\u00e1diz'],
+['Mar\u00eda Teresa Marcos-Almaraz','PhD 2011 \u00b7 researcher, IBGM Valladolid']
+];
+document.getElementById('alumni').innerHTML=alumni.map(([n,r])=>`<div><b>${n}</b><span>${r}</span></div>`).join('');
+
+const pubs=[
+['2025','Inactivation of the PHD3\u2013FOXO3 axis blunts the type I interferon response in microglia and ameliorates Alzheimer\u2019s disease progression','Sanchez-Garcia MA, Lara-Ure\u00f1a N, March-Diaz R, \u2026 Rosales-Nieves AE, Pascual A','Science Advances','11, eadu2244','10.1126/sciadv.adu2244'],
+['2024','Microglia mitochondrial complex I deficiency during development induces glial dysfunction and early lethality','Mora-Romero B, Capelo-Carrasco N, P\u00e9rez-Moreno JJ, \u2026 Mac\u00edas D, Rosales-Nieves AE, Pascual A','Nature Metabolism','6, 1479\u20131491','10.1038/s42255-024-01081-0'],
+['2021','Non-productive angiogenesis disassembles A\u00df plaque-associated blood vessels','\u00c1lvarez-Vergara MI, Rosales-Nieves AE, March-Diaz R, \u2026 Vitorica J, Pascual A','Nature Communications','12, 3098','10.1038/s41467-021-23337-z'],
+['2021','Hypoxia compromises the mitochondrial metabolism of Alzheimer\u2019s disease microglia via HIF1','March-Diaz R, Lara-Ure\u00f1a N, Romero-Molina C, \u2026 Vitorica J, Pascual A','Nature Aging','1, 385\u2013399','10.1038/s43587-021-00054-2'],
+['2018','Substantia nigra dopaminergic neurons and striatal interneurons are engaged in three parallel but interdependent postnatal neurotrophic circuits','Ortega-de San Luis C, Sanchez-Garcia M, Nieto-Gonzalez JL, \u2026 Fernandez-Chacon R, Pascual A','Aging Cell','17, e12821',''],
+['2017','Acute and chronic sustained hypoxia do not substantially regulate amyloid-\u03b2 peptide generation in vivo','Serrano-Pozo A, S\u00e1nchez-Garc\u00eda MA, Heras-Garv\u00edn A, \u2026 Vitorica J, Pascual A','PLoS ONE','12, e0170345','10.1371/journal.pone.0170345'],
+['2016','Simultaneous detection of both GDNF and GFR\u03b11 expression patterns in the mouse central nervous system','Ortega-de San Luis C, Pascual A','Frontiers in Neuroanatomy','10, 1\u201324',''],
+['2013','Age-mediated transcriptomic changes in adult mouse substantia nigra','Gao L, Hidalgo-Figueroa M, Escudero LM, L\u00f3pez-Barneo J, Pascual A','PLoS ONE','8, e62456','10.1371/journal.pone.0062456'],
+['2012','Prolyl hydroxylase-dependent modulation of eukaryotic elongation factor 2 activity and protein translation in acute hypoxia','Romero-Ruiz A, Bautista L, Navarro V, \u2026 L\u00f3pez-Barneo J, Pascual A','Journal of Biological Chemistry','287, 9651\u20139658',''],
+['2012','GDNF is predominantly expressed in the PV+ neostriatal interneuronal ensemble in normal mouse and after injury of the nigrostriatal pathway','Hidalgo-Figueroa M, Bonilla S, Guti\u00e9rrez F, Pascual A, L\u00f3pez-Barneo J','Journal of Neuroscience','32, 864\u2013872',''],
+['2012','Alpha-hemoglobin regulates sympathoadrenal cell metabolism to maintain catecholaminergic phenotype','Marcos-Almaraz MT, Rodriguez-Gomez JA, L\u00f3pez-Barneo J, Pascual A','Biochemical Journal','441, 843\u2013850',''],
+['2009','Differential proteomic analysis of adrenal gland during postnatal development','Pascual A, Romero-Ruiz A, L\u00f3pez-Barneo J','Proteomics','9, 2946\u20132954','']
+];
+const pm=t=>'https://pubmed.ncbi.nlm.nih.gov/?term='+encodeURIComponent(t);
+document.getElementById('pubs').innerHTML=pubs.map(([y,t,a,j,v,d])=>`<li class="pub"><div class="y">${y}</div><div><b>${t}</b><div class="a">${a.replace('Pascual A','<b style="display:inline;font:inherit;font-weight:600">Pascual A</b>')}</div><div class="j"><i>${j}</i> ${v} · ${d?`<a href="https://doi.org/${d}">doi:${d}</a>`:`<a href="${pm(t)}">PubMed</a>`}</div></div></li>`).join('');
+
+const news=[
+['May 2025','A new target for Alzheimer\u2019s treatment','Our study in Science Advances shows that the enzyme PHD3 in microglia drives a harmful interferon response and accelerates Alzheimer\u2019s pathology.'],
+['2024','Microglial mitochondria in development','In Nature Metabolism we report that loss of mitochondrial complex I in developing microglia causes glial dysfunction and early lethality.'],
+['May 2021','Why blood vessels vanish around plaques','Published in Nature Communications: angiogenesis starts around amyloid plaques but fails, disassembling capillaries and leaving vascular scars.']
+];
+document.getElementById('newsList').innerHTML=news.map(([d,t,p])=>`<article><time>${d}</time><h3>${t}</h3><p>${p}</p></article>`).join('');
+}
+</script>
+</body>
+</html>
